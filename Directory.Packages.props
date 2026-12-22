@@ -79,6 +79,7 @@
     <!-- Shouldly, not FluentAssertions: v8 of the latter is no longer free for
          commercial use, and this library is MIT. -->
     <PackageVersion Include="Shouldly" Version="4.3.0" />
+    <PackageVersion Include="YamlDotNet" Version="18.1.2" />
   </ItemGroup>
 
 </Project>
